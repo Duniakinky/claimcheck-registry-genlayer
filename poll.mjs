@@ -2,9 +2,9 @@ import { readFileSync } from 'node:fs';
 import { createAccount, createClient, isSuccessful } from 'genlayer-js';
 import { studionet } from 'genlayer-js/chains';
 
-const ADDRESS = '0xE22C379b2701c8047F96aa30875128ECD3D55379';
-const HASH = '0x670cf80b868101bec7f30dcb06f3ca641c6c611de2cfc4b5fe11ba67c9432a89';
-const key = readFileSync(process.env.HOME + '/.local/share/open-math/my-agent.key', 'utf8').trim();
+const ADDRESS = '0xc9A8EF54c1041e346e3B16FE637143D4bb1Aa9Eb';
+const HASH = '0x6476921fa466da16805e82d5ff30d31c4ed513a8483943cf3abfc0f86aafd30c';
+const key = readFileSync(process.env.HOME + '/workspace/genlayer-portal/agent_wallet_key', 'utf8').trim();
 const account = createAccount(key.startsWith('0x') ? key : '0x' + key);
 const client = createClient({ chain: studionet, account });
 
